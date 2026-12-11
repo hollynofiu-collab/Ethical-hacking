@@ -1,6 +1,15 @@
-# 🔐 Ethical-Hacking
+# KIOPTRIX LAB 
 
-Welcome to my Ethical hacking journey repository.
+### Project Overview
+
+| Category | Details |
+|---|---|
+| **Target** | Kioptrix |
+| **Testing Environment** | Kali Linux (VirtualBox) |
+| **Assessment Type** | Vulnerability Assessment and Penetration Testing (VAPT) practical lab |
+| **Duration** | 5 Days |
+| **Approach** | Reconnaissance, enumeration, vulnerability assessment, exploitation and evidence collection |
+| **Prepared by** |Nofiu Olamide |
 
 This repository documents my practical learning and development in ethical and penetration testing through hands-on assessments on intentionally vulnerable machines.
 
